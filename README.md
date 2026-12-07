@@ -49,10 +49,10 @@ I'm interested in turning complex problems into useful software—connecting mat
 | Skill | What you can do with it |
 | :--- | :--- |
 | [**Recall**](https://github.com/Edgarzwj/recall) | Keep a local record of a decision and its rationale. Ask why a team chose a particular approach and retrieve the original context. |
-| [**Strata Verify**](./skills/strata-verify/SKILL.md) | Verify which Git revision was tested across two environments and distinguish passed tests from skipped cases or stale reports. |
-| **Passage Atelier** · Itinerary Proposals & Quotes | Turn a travel brief into a day-by-day proposal. Calculate room nights, shared transport and traveler-specific costs using supplied rates, and flag any costs still awaiting quotes. |
-| **Product Design Gallery** by Edgar | Compare two interaction patterns for the same task, record what you observed and decide which pattern belongs in your design library. |
-| **PPT Beauty Handbook** by Edgar | Choose a slide layout that fits the audience and the evidence. Turn a page of notes or a table into a design brief for one slide. |
+| [**Strata Verify**](https://github.com/Edgarzwj/Edgarzwj/blob/main/skills/strata-verify/SKILL.md) | Verify which Git revision was tested across two environments and distinguish passed tests from skipped cases or stale reports. |
+| [**Passage Atelier**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/passage-atelier) · Itinerary Proposals & Quotes | Turn a travel brief into a day-by-day proposal. Calculate room nights, shared transport and traveler-specific costs using supplied rates, and flag any costs still awaiting quotes. |
+| [**Product Design Gallery**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/product-design-gallery) by Edgar | Compare two interaction patterns for the same task, record what you observed and decide which pattern belongs in your design library. |
+| [**PPT Beauty Handbook**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/ppt-beauty-handbook) by Edgar | Choose a slide layout that fits the audience and the evidence. Turn a page of notes or a table into a design brief for one slide. |
 
 ## Learning & exploration
 
