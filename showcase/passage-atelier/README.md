@@ -2,6 +2,8 @@
 
 By Edgar
 
+**Where to get the skill** · Agensi listing pending. This page will link directly to the product and show its price if a paid edition launches.
+
 A travel designer can use Passage Atelier to turn a brief into a paced itinerary and a quote the traveler can check line by line. Room nights, tickets and shared services use different units. Items awaiting a supplier price stay visible in the quote.
 
 ## A weekend for two adults and one child

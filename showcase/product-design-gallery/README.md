@@ -2,6 +2,8 @@
 
 By Edgar
 
+**Where to get the skill** · Agensi listing pending. This page will link directly to the product and show its price if a paid edition launches.
+
 A team reviewing an interaction can compare two versions side by side, record what happened and tie its decision to a specific version and task. The example below comes from an offline prototype with fictional files.
 
 ## What should happen when one of three exports fails?
