@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://github.com/Edgarzwj?tab=repositories">Explore my repositories</a>
   ·
-  <a href="./PROJECTS.md">Project directory</a>
+  <a href="#agent-skills">Agent skills</a>
 </p>
 
 ---
@@ -41,13 +41,17 @@ I'm interested in turning complex problems into useful software—connecting mat
 | Project | What it's about |
 | :--- | :--- |
 | [**Portfolio**](https://github.com/Edgarzwj/portfolio) | A home for my projects and selected work. |
-| [**DeepSeek Harness Launcher**](https://github.com/Edgarzwj/DeepSeek-Harness-Launcher) | A Windows desktop launcher for DeepSeek Harness with automatic Node.js installation. |
-| [**Novel to Script**](https://github.com/Edgarzwj/novel-to-script) | An AI-assisted tool for adapting novels into scripts. |
-| [**Recall**](https://github.com/Edgarzwj/recall) | A local-first memory system for decisions and experience. |
 | [**Flowboard**](https://github.com/Edgarzwj/flowboard) | A single-file, dependency-free whiteboard prototype built with Canvas and vanilla JavaScript. |
 | [**Deaify**](https://github.com/Edgarzwj/deaify) | Tools and guidance for improving AI-generated code, with an algorithms and systems focus. |
 
-→ [Browse the project directory](./PROJECTS.md) for more tools, experiments, and learning resources.
+## Agent skills
+
+| Skill | What you can do with it |
+| :--- | :--- |
+| [**Recall**](https://github.com/Edgarzwj/recall) | Keep a local record of a decision and its rationale. Ask why a team chose a particular approach and retrieve the original context. |
+| **Custom Itinerary** | Turn a travel brief into a day-by-day proposal. Check how room nights, shared transport and per-person costs add up to the group quote. |
+| **Product Design Gallery** | Compare two interaction patterns for the same task, record what you observed and decide which pattern belongs in your design library. |
+| **PPT Beauty Handbook** | Choose a slide layout that fits the audience and the evidence. Turn a page of notes or a table into a design brief for one slide. |
 
 ## Learning & exploration
 
