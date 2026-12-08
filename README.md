@@ -54,6 +54,8 @@ I'm interested in turning complex problems into useful software—connecting mat
 | [**Product Design Gallery**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/product-design-gallery) by Edgar | Compare two interaction patterns for the same task, record what you observed and decide which pattern belongs in your design library. |
 | [**PPT Beauty Handbook**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/ppt-beauty-handbook) by Edgar | Choose a slide layout that fits the audience and the evidence. Turn a page of notes or a table into a design brief for one slide. |
 
+Community case galleries by Edgar · [Product design cases](showcase/product-design-gallery/cases/) · [Presentation cases](showcase/ppt-beauty-handbook/cases/). Contributions in English or Chinese are welcome via pull request.
+
 ## Learning & exploration
 
 - **Language & speech technology:** automatic speech recognition and language-related algorithms.
