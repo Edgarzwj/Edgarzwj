@@ -6,6 +6,8 @@ By Edgar
 
 A team reviewing an interaction can compare two versions side by side, record what happened and tie its decision to a specific version and task. The example below comes from an offline prototype with fictional files.
 
+In the author’s experience, using **Codex and Claude Code** together noticeably improves design reviews. Codex builds the comparison from the two versions. Claude Code reads the actual screens and predicts which items an action will affect. Comparing that prediction with the observed result gives the team a concrete reason to revise or keep the design.
+
 ## What should happen when one of three exports fails?
 
 Two files are ready. The third, `Spring index.csv`, failed. The user wants to recover that file and keep the completed exports available.

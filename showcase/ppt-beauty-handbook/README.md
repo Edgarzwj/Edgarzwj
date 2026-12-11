@@ -6,6 +6,8 @@ By Edgar
 
 This handbook helps presenters turn a table or page of notes into a slide built around the audience's decision. In this example, a director and a shift supervisor receive the same weekly snapshot and need different views of it.
 
+In the author’s own presentations, pairing **Codex and Claude Code** has noticeably improved the finished slides. Codex builds the editable deck. Claude Code reviews the rendered slides for ambiguous numbers and charts, and Codex checks the source data and revises the layout. The lunar example led to a shared baseline for the number and unit, and two matched views of the Moon to explain libration.
+
 ![Two slide layouts using the same queue data. River leads by overdue rate at 30 percent, while North has the most overdue cases at 12.](queue-review.png)
 
 | Site | Open cases | Over 7 days | Overdue share |
