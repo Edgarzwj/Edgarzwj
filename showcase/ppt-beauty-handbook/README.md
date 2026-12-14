@@ -2,7 +2,9 @@
 
 By Edgar
 
-**Product preview** · A paid edition is planned for Agensi. This page shows a sample. The skill and installation files are private.
+**Where to get the skill** · Agensi listing pending. This page will link directly to the product and show its price if a paid edition launches.
+
+**GitHub hosts this preview only.** The skill and installation files are private.
 
 The handbook helps you turn a table or a set of notes into an editable PowerPoint presentation. Start with the decision your audience needs to make. That choice changes what belongs on the slide, how the figures are ordered and which comparison comes first.
 
