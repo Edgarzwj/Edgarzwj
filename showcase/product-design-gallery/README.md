@@ -1,20 +1,26 @@
 # Product Design Gallery
 
-By Edgar
+By Edgar · A preview of the design review skill
 
-**Where to get the skill** · Agensi listing pending. This page will link directly to the product and show its price if a paid edition launches.
+Compare two versions of one task, record what changed, and give your team a check they can repeat. A good review can turn on a detail that disappears by the time you see the final screen.
 
-A team reviewing an interaction can compare two versions side by side, record what happened and tie its decision to a specific version and task. The example below comes from an offline prototype with fictional files.
+## One export failed. What happens to the other two?
 
-In the author’s experience, using **Codex and Claude Code** together noticeably improves design reviews. Codex builds the comparison from the two versions. Claude Code reads the actual screens and predicts which items an action will affect. Comparing that prediction with the observed result gives the team a concrete reason to revise or keep the design.
+Two files are ready. A third, `Spring index.csv`, failed. You need one of the completed files while the CSV retries.
 
-## What should happen when one of three exports fails?
+Here is what happened in two versions of an offline prototype using fictional files.
 
-Two files are ready. The third, `Spring index.csv`, failed. The user wants to recover that file and keep the completed exports available.
+| Action | Files processing during retry | Files still ready |
+| --- | ---: | ---: |
+| Retry all | 3 | 0 |
+| Retry the failed file | 1 | **2** |
 
-| Version | Action | Observed result |
-| --- | --- | --- |
-| Batch retry | Choose **Retry all** | All three files return to processing, including the two that had finished. |
-| File retry | Choose **Retry Spring index.csv** | Only the failed file returns to processing. The two completed files stay ready. |
+**Recommendation** — Put the retry action on the failed row. The user can recover the CSV while the two completed files stay ready.
 
-For recovery of one failed file on desktop, the second interaction preserves completed work. A reviewer can record that conclusion against this version, then evaluate a separate failure of the entire batch on its own evidence.
+**Check it in the product** — Retry one failed file. While it is still processing, open both completed files. Check that each download works and that neither file reenters the queue.
+
+## How I review a decision
+
+I use Codex to build the comparison and ask Claude Code to predict which items each button will affect. Then I try the actions and compare the prediction with what actually happens.
+
+**Availability** — A paid edition is planned for Agensi. The product link and price will appear here when published.
