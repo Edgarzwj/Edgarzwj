@@ -40,8 +40,14 @@ The sites and figures in this one-week example are fictional.
 
 网点和数字均为虚构。GitHub 仅展示案例，付费版计划在 Agensi 上架。
 
+[反馈具体样页](https://github.com/Edgarzwj/Edgarzwj/issues/new?title=%5BPPT%5D%20&body=%E5%93%AA%E4%B8%80%E9%A1%B5%EF%BC%9F%E5%8F%AF%E4%BB%A5%E5%A1%AB%E5%85%AC%E5%BC%80%E6%A1%88%E4%BE%8B%E5%90%8D%E6%88%96%E7%BC%96%E5%8F%B7%E3%80%82%0A%0A%E4%BD%A0%E5%9C%A8%E5%93%AA%E9%87%8C%E7%9C%8B%E8%BF%99%E9%A1%B5%EF%BC%9F%0A%0A%E5%93%AA%E5%A4%84%E6%98%BE%E6%97%A7%E3%80%81%E4%B8%8D%E5%A5%BD%E7%9C%8B%E6%88%96%E4%B8%8D%E5%A5%BD%E8%AF%BB%EF%BC%9F%0A%0A%E5%93%AA%E5%A4%84%E5%B8%8C%E6%9C%9B%E4%BF%9D%E7%95%99%EF%BC%9F%0A%0A%E8%BF%99%E9%87%8C%E6%98%AF%E5%85%AC%E5%BC%80%E8%AE%A8%E8%AE%BA%EF%BC%8C%E8%AF%B7%E5%8B%BF%E6%8F%90%E4%BA%A4%E5%AE%A2%E6%88%B7%E8%B5%84%E6%96%99%E3%80%81%E6%9C%AA%E5%85%AC%E5%BC%80%E8%AF%BE%E4%BB%B6%E6%88%96%E4%BB%98%E8%B4%B9%E6%96%87%E4%BB%B6%E3%80%82)。只需说出哪一页、在哪里看、哪里显旧或难读。讨论公开可见，请勿附上客户资料、私人演示稿或付费文件。
+
 </details>
 
 ## How I check a deck
 
 I build the editable slides in Codex and use Claude Code for a second reading of the rendered pages when available. For this example, the check is simple. Can a reader name the site with the highest rate and the one with the most cases, and see the totals behind both answers?
+
+## What would you change?
+
+[Give feedback on a slide](https://github.com/Edgarzwj/Edgarzwj/issues/new?title=%5BPPT%5D%20&body=Which%20slide%20or%20public%20example%3F%0A%0AWhere%20did%20you%20view%20it%3F%0A%0AWhat%20felt%20dated%2C%20unclear%20or%20out%20of%20place%3F%0A%0AWhat%20would%20you%20keep%3F%0A%0APlease%20use%20public%20information%20only.%20Omit%20customer%20data%2C%20private%20decks%20and%20paid%20files.) in English or Chinese. Name the example and tell me what felt dated or hard to read. A short note like “I lost the totals when I viewed the chart on a projector” is enough. Issues are public. Please leave out private decks, customer information and paid files.
