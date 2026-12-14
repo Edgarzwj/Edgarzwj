@@ -51,7 +51,7 @@ I'm interested in turning complex problems into useful software—connecting mat
 | [**Recall**](https://github.com/Edgarzwj/recall) | Keep a local record of a decision and its rationale. Ask why a team chose a particular approach and retrieve the original context. |
 | [**Strata Verify**](https://github.com/Edgarzwj/Edgarzwj/blob/main/skills/strata-verify/SKILL.md) | Verify which Git revision was tested across two environments and distinguish passed tests from skipped cases or stale reports. |
 | [**Passage Atelier**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/passage-atelier) · Itinerary Proposals & Quotes | Turn a travel brief into a day-by-day proposal. Calculate room nights, shared transport and traveler-specific costs using supplied rates, and flag any costs still awaiting quotes. |
-| [**Product Design Gallery**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/product-design-gallery) by Edgar | Compare two interaction patterns for the same task, record what you observed and decide which pattern belongs in your design library. |
+| [**Product Design Gallery**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/product-design-gallery) by Edgar | Compare two designs for one task. See how the scope of a retry button affects completed exports. **Preview only** · Paid release planned on Agensi. |
 | [**PPT Beauty Handbook**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/ppt-beauty-handbook) by Edgar | Turn notes or data into an editable PowerPoint deck. See how two people can use the same numbers to make different decisions. **Preview only** · Paid release planned on Agensi. |
 
 ## Learning & exploration
