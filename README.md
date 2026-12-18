@@ -54,6 +54,8 @@ I'm interested in turning complex problems into useful software—connecting mat
 | [**Product Design Gallery**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/product-design-gallery) by Edgar | Compare two designs for one task. See how the scope of a retry button affects completed exports. **Preview only** · Paid release planned on Agensi. |
 | [**PPT Beauty Handbook**](https://github.com/Edgarzwj/Edgarzwj/tree/main/showcase/ppt-beauty-handbook) by Edgar | Turn notes or data into an editable PowerPoint deck. See how two people can use the same numbers to make different decisions. **Preview only** · Paid release planned on Agensi. |
 
+Community case galleries by Edgar · [Product design cases](showcase/product-design-gallery/cases/) · [Presentation cases](showcase/ppt-beauty-handbook/cases/). Contributions in English or Chinese are welcome via pull request.
+
 ## Learning & exploration
 
 - **Language & speech technology:** automatic speech recognition and language-related algorithms.

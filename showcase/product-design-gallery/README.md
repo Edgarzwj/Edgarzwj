@@ -2,6 +2,8 @@
 
 By Edgar
 
+[Browse the case gallery](cases/) · [Contribute a case to Edgar](CONTRIBUTING.md)
+
 **Where to get the skill** · Agensi listing pending. This page will link directly to the product and show its price if a paid edition launches.
 
 **GitHub hosts this preview only.** A paid edition is planned for Agensi.
