@@ -1,3 +1,5 @@
+<p align="right"><a href="./README_CN.md">中文</a> | <strong>English</strong></p>
+
 <p align="center">
   <strong>MATHEMATICS · SOFTWARE · DATA · PRODUCT</strong>
 </p>
@@ -40,7 +42,7 @@ I'm interested in turning complex problems into useful software—connecting mat
 
 | Project | What it's about |
 | :--- | :--- |
-| [**Portfolio**](https://github.com/Edgarzwj/portfolio) | A home for my projects and selected work. |
+| [**Edgar’s Portfolio**](https://github.com/Edgarzwj/portfolio) | A home for my projects and selected work. |
 | [**Flowboard**](https://github.com/Edgarzwj/flowboard) | A single-file, dependency-free whiteboard prototype built with Canvas and vanilla JavaScript. |
 | [**Deaify**](https://github.com/Edgarzwj/deaify) | Tools and guidance for improving AI-generated code, with an algorithms and systems focus. |
 
@@ -60,7 +62,7 @@ I'm interested in turning complex problems into useful software—connecting mat
 - **Data engineering:** data pipelines, data quality, and reproducible processing.
 - **Software & product:** building usable applications and evaluating how well they solve real problems.
 
-My [ASR learning path](https://github.com/Edgarzwj/asr-learning-path) collects speech recognition study materials and learning notes.
+My [Speech Atlas study notes](https://github.com/Edgarzwj/asr-learning-path) collects speech recognition study materials and learning notes.
 
 ## Connect
 
